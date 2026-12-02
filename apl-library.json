@@ -1,0 +1,18 @@
+{
+  "name": "huggingface_hub",
+  "version": "1.0.0",
+  "title": "مكتبة huggingface_hub للغة APL",
+  "description": "منصة هاجينغ فيس. كلمات عربية للغة APL تلف حزمة huggingface_hub.",
+  "entry": "huggingface_hub_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "huggingface-hub"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "huggingface_hub"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-huggingface_hub"
+}
